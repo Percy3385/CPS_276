@@ -1,7 +1,7 @@
 <?php
 require_once 'classes/date_time.php';
 
-// Create an object from the Date_time class
+// Q2.Create an object from the Date_time class
 $dt = new Date_time();
 
 // Check if the Add Note button was clicked
